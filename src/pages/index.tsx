@@ -25,7 +25,7 @@ export default function Home() {
       {/* <Header /> */}
       {/* useRef in h1 heading: */}
       <Navbar
-        title="SajidHanifApp"
+        title="SajidHanif"
         servicesText="Services"
         serviceOne="Counter App"
         serviceTwo="Todo List App"
@@ -36,7 +36,7 @@ export default function Home() {
         galleryText="Gallery"
       />
       <center>
-        <h1 className="h1-color" ref={h1Ref}>Welcome to SajidHanifApp</h1>
+        <h1 className="h1-color" ref={h1Ref}>Welcome to SajidHanif</h1>
         <Link href="/login">Login</Link>
         <br />
         <br />
